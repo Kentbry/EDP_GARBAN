@@ -8,7 +8,17 @@
     box-sizing: border-box;
 }
 
+html {
+    height: 100%;
+}
+
 body {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
     font-family: Arial, Helvetica, sans-serif;
     background-color: #f4f7f6;
     color: #333;
@@ -19,19 +29,20 @@ body {
 ======================================== */
 
 .header {
+    flex: 0 0 auto;
     background-color: #0f766e;
     color: white;
     text-align: center;
-    padding: 25px 15px;
+    padding: 12px 15px;
 }
 
 .header h1 {
-    font-size: 28px;
-    margin-bottom: 8px;
+    font-size: 24px;
+    margin-bottom: 4px;
 }
 
 .header p {
-    font-size: 15px;
+    font-size: 14px;
 }
 
 /* ========================================
@@ -39,14 +50,27 @@ body {
 ======================================== */
 
 .container {
-    width: 90%;
+    width: 100%;
     max-width: 1200px;
-    margin: 30px auto;
+    min-height: 0;
+    flex: 1 1 auto;
+    display: flex;
+    margin: 0 auto;
+    padding: 10px 5%;
+}
+
+.map-section {
+    width: 100%;
+    min-height: 0;
+    flex: 1;
+    display: grid;
+    grid-template-rows: auto auto auto minmax(0, 1fr) auto;
+    gap: 8px;
 }
 
 .map-section h2 {
     text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 0;
     color: #0f766e;
 }
 
@@ -58,7 +82,8 @@ body {
     position: relative;
     display: flex;
     max-width: 600px;
-    margin: 0 auto 20px;
+    width: 100%;
+    margin: 0 auto;
     gap: 8px;
 }
 
@@ -136,18 +161,23 @@ body {
 
 .dropdown-container {
     max-width: 600px;
-    margin: 0 auto 20px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    align-items: center;
+    gap: 8px;
+    margin: 0 auto;
 }
 
 .dropdown-container label {
     display: block;
-    margin-bottom: 8px;
     font-weight: bold;
 }
 
 #locationDropdown {
     width: 100%;
-    padding: 12px;
+    min-width: 0;
+    padding: 8px 12px;
     font-size: 15px;
     border: 1px solid #ccc;
     border-radius: 8px;
@@ -160,7 +190,8 @@ body {
 
 #mymap {
     width: 100%;
-    height: 600px;
+    height: 100%;
+    min-height: 0;
     border: 2px solid #0f766e;
     border-radius: 10px;
     z-index: 1;
@@ -285,12 +316,12 @@ body {
     display: flex;
     justify-content: center;
     gap: 10px;
-    margin-top: 15px;
+    margin-top: 0;
     flex-wrap: wrap;
 }
 
 .map-controls button {
-    padding: 12px 20px;
+    padding: 8px 16px;
     border: none;
     border-radius: 8px;
     background-color: #0f766e;
@@ -308,6 +339,7 @@ body {
 ======================================== */
 
 .footer {
+    display: none;
     text-align: center;
     background-color: #134e4a;
     color: white;
@@ -327,20 +359,11 @@ body {
     }
 
     .container {
-        width: 95%;
-        margin: 20px auto;
-    }
-
-    #mymap {
-        height: 450px;
-    }
-
-    .search-container {
-        flex-wrap: wrap;
+        padding: 8px 2.5%;
     }
 
     #locationSearch {
-        width: 100%;
+        width: auto;
     }
 
     .map-controls button {
@@ -350,17 +373,38 @@ body {
 }
 
 @media screen and (max-width: 480px) {
+    .header {
+        padding: 8px 12px;
+    }
 
-    #mymap {
-        height: 400px;
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .header p {
+        display: none;
+    }
+
+    .map-section {
+        gap: 5px;
+    }
+
+    .dropdown-container {
+        gap: 6px;
+        font-size: 14px;
+    }
+
+    #locationDropdown {
+        padding: 7px 8px;
     }
 
     .map-controls {
-        flex-direction: column;
+        flex-direction: row;
     }
 
     .map-controls button {
-        width: 100%;
+        width: auto;
+        flex: 1;
     }
 
 }

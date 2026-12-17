@@ -113,7 +113,7 @@ const locations = [
     {
         id: "10",
         name: "Garban house",
-        description: "Ayaw namog anhi dari",
+        description: "Behon's domain",
         lat: 8.422169363925045,
         lng: 124.81188821518535,
         zoom: 18,
@@ -256,11 +256,21 @@ const locationBounds = L.latLngBounds(
     })
 );
 
-// Automatically adjust map to show all markers
-map.fitBounds(locationBounds, {
-    padding: [60, 60],
-    maxZoom: 15
+// Start at Garban house instead of fitting every marker into view
+const defaultLocation = markers.find(function (item) {
+    return item.location.id === "10";
 });
+
+if (!defaultLocation) {
+    throw new Error('Default map location with id "10" was not found.');
+}
+
+map.setView(
+    [defaultLocation.location.lat, defaultLocation.location.lng],
+    defaultLocation.location.zoom
+);
+locationDropdown.value = defaultLocation.location.id;
+defaultLocation.marker.openPopup();
 
 
 /* ========================================

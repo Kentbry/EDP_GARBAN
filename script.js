@@ -1,6 +1,15 @@
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
+const startButton = document.querySelector(".start-button");
+if (startButton) {
+    document.addEventListener("keydown", event => {
+        if (event.key !== "Enter" || event.repeat) return;
+        event.preventDefault();
+        window.location.assign(startButton.href);
+    });
+}
+
 if (menuToggle && navLinks) {
     menuToggle.addEventListener("click", () => {
         const open = navLinks.classList.toggle("open");

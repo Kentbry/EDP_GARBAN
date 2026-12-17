@@ -774,7 +774,7 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
         radial-gradient(circle at 68px 38px, #FFD23F 0 1.5px, transparent 2px),
         radial-gradient(circle at 34px 72px, #F4F4F4 0 1px, transparent 1.5px);
     background-size: 96px 96px, 112px 112px, 64px 64px;
-    font-family: "Pixelify Sans", monospace;
+    font-family: "VT323", monospace;
 }
 .home-page::after {
     content: "";
@@ -809,7 +809,7 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
 .home-page .nav-links { gap: 22px; }
 .home-page .nav-links a {
     color: #F4F4F4;
-    font-family: "Pixelify Sans", monospace;
+    font-family: "VT323", monospace;
     font-size: 17px;
     letter-spacing: 0;
     text-transform: uppercase;
@@ -899,7 +899,7 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
     justify-content: center;
     gap: 8px;
     color: #F4F4F4;
-    font-family: "Pixelify Sans", monospace;
+    font-family: "VT323", monospace;
     font-size: 13px;
 }
 .home-page .character-year span {
@@ -925,7 +925,7 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
 .home-page .character-school {
     margin: 6px 0 0;
     color: #F4F4F4;
-    font-family: "Pixelify Sans", monospace;
+    font-family: "VT323", monospace;
     text-align: center;
 }
 .home-page .character-class strong { color: #06D6A0; }
@@ -956,7 +956,7 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
     max-width: 700px;
     margin: 0 0 18px;
     color: #F4F4F4;
-    font-family: "Pixelify Sans", monospace;
+    font-family: "VT323", monospace;
     font-size: clamp(17px, 2vw, 21px);
     line-height: 1.45;
 }
@@ -1005,7 +1005,7 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
 .home-page .status-bar div p,
 .home-page .status-bar > a,
 .home-page .status-bar > a b {
-    font-family: "Pixelify Sans", monospace;
+    font-family: "VT323", monospace;
 }
 .home-page .status-bar div span { color: #FFD23F; }
 .home-page .status-bar div p { color: #F4F4F4; }
@@ -1076,31 +1076,42 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
     --gold: #FFD23F;
     --line: #F4F4F4;
     background-color: #1B1F3B;
+    position: relative;
+    isolation: isolate;
     background-image:
-        radial-gradient(circle at 12px 14px, #F4F4F4 0 2px, transparent 2.5px),
-        radial-gradient(circle at 68px 38px, #FFD23F 0 1.5px, transparent 2px),
-        radial-gradient(circle at 34px 72px, #F4F4F4 0 1px, transparent 1.5px);
+        radial-gradient(circle at 12px 14px, rgba(244, 244, 244, .12) 0 2px, transparent 2.5px),
+        radial-gradient(circle at 68px 38px, rgba(255, 210, 63, .10) 0 1.5px, transparent 2px),
+        radial-gradient(circle at 34px 72px, rgba(244, 244, 244, .08) 0 1px, transparent 1.5px);
     background-size: 96px 96px, 112px 112px, 64px 64px;
     color: #F4F4F4;
-    font-family: "Pixelify Sans", monospace;
+    font-family: "VT323", monospace;
 }
 .pixel-page::after {
     content: "";
-    position: fixed;
-    z-index: -1;
+    position: absolute;
+    z-index: 0;
     left: 0;
     right: 0;
     bottom: 0;
     height: 42px;
+    pointer-events: none;
     border-top: 6px solid #06D6A0;
     background:
         linear-gradient(135deg, #06D6A0 25%, transparent 25%) 0 0 / 16px 16px,
         linear-gradient(225deg, #06D6A0 25%, transparent 25%) 8px 0 / 16px 16px,
         #2D3561;
 }
-.pixel-page .nav,
+.pixel-page .nav {
+    position: relative;
+    z-index: 2;
+    width: min(1180px, calc(100% - 48px));
+}
 .pixel-page main,
-.pixel-page .footer { width: min(1180px, calc(100% - 48px)); }
+.pixel-page .footer {
+    position: relative;
+    z-index: 1;
+    width: min(1180px, calc(100% - 48px));
+}
 .pixel-page .nav { height: 86px; border: 0; }
 .pixel-page .brand {
     display: inline;
@@ -1115,7 +1126,7 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
 .pixel-page .nav-links { gap: 22px; }
 .pixel-page .nav-links a {
     color: #F4F4F4;
-    font-family: "Pixelify Sans", monospace;
+    font-family: "VT323", monospace;
     font-size: 17px;
     letter-spacing: 0;
     text-transform: uppercase;
@@ -1160,7 +1171,7 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
 .pixel-page .project-top p,
 .pixel-page .project-tech {
     color: #06D6A0;
-    font-family: "Pixelify Sans", monospace;
+    font-family: "VT323", monospace;
     letter-spacing: 1px;
 }
 .pixel-page .about-grid,
@@ -1205,7 +1216,7 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
 }
 .pixel-page .education-item summary::after {
     color: #FFD23F;
-    font-family: "Pixelify Sans", monospace;
+    font-family: "VT323", monospace;
     transform: none;
     content: "▼";
 }
@@ -1220,7 +1231,7 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
 .pixel-page .filter {
     box-shadow: 4px 4px 0 #101322;
     color: #F4F4F4;
-    font-family: "Pixelify Sans", monospace;
+    font-family: "VT323", monospace;
     font-size: 14px;
     letter-spacing: 0;
 }
@@ -1257,7 +1268,7 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
 .pixel-page .project-card > a {
     border-top: 3px solid #F4F4F4;
     color: #06D6A0;
-    font-family: "Pixelify Sans", monospace;
+    font-family: "VT323", monospace;
     letter-spacing: 0;
 }
 .pixel-page .contact-grid { min-height: 620px; }
@@ -1280,7 +1291,7 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
 .pixel-page .contact-link span,
 .pixel-page .contact-link b {
     color: inherit;
-    font-family: "Pixelify Sans", monospace;
+    font-family: "VT323", monospace;
 }
 .pixel-page .map-panel { height: 620px; padding: 12px; }
 .pixel-page .leaflet-embed {
@@ -1292,7 +1303,7 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
 .pixel-page .footer {
     border-top: 4px solid #F4F4F4;
     color: #C9CBE0;
-    font-family: "Pixelify Sans", monospace;
+    font-family: "VT323", monospace;
 }
 .pixel-page .footer a { color: #FFD23F; }
 .pixel-page a:focus-visible,
@@ -1302,6 +1313,77 @@ main { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
     outline-offset: 4px;
 }
 .pixel-page .tag-list span { box-shadow: 4px 4px 0 #101322; }
+
+.home-page { font-family: "VT323", monospace; }
+
+.landing-page {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background-color: #1B1F3B;
+    background-image:
+        radial-gradient(circle at 12px 14px, rgba(244, 244, 244, .12) 0 2px, transparent 2.5px),
+        radial-gradient(circle at 68px 38px, rgba(255, 210, 63, .10) 0 1.5px, transparent 2px),
+        radial-gradient(circle at 34px 72px, rgba(244, 244, 244, .08) 0 1px, transparent 1.5px);
+    background-size: 96px 96px, 112px 112px, 64px 64px;
+    color: #F4F4F4;
+    font-family: "VT323", monospace;
+}
+.title-screen {
+    width: min(100%, 1000px);
+    min-height: calc(100vh - 48px);
+    min-height: calc(100svh - 48px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(24px, 5vh, 48px);
+    padding: 40px 24px;
+    text-align: center;
+}
+.title-screen h1 {
+    max-width: 100%;
+    margin: 0;
+    color: #FFD23F;
+    font-family: "Press Start 2P", monospace;
+    font-size: clamp(20px, 5vw, 48px);
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+    text-shadow: 6px 6px 0 #101322;
+}
+.title-screen p {
+    margin: 0;
+    font-size: clamp(30px, 6vw, 52px);
+    line-height: 1.1;
+}
+.start-button {
+    display: inline-block;
+    padding: 18px 24px;
+    border: 4px solid #F4F4F4;
+    background: #2D3561;
+    box-shadow: 6px 6px 0 #101322;
+    color: #06D6A0;
+    font-size: clamp(24px, 5vw, 36px);
+    text-align: center;
+    animation: start-blink 1s steps(2, start) infinite;
+}
+.start-button:hover,
+.start-button:focus-visible {
+    background: #FFD23F;
+    color: #1B1F3B;
+}
+.landing-page a:focus-visible {
+    outline: 4px solid #06D6A0;
+    outline-offset: 6px;
+}
+@keyframes start-blink {
+    50% { opacity: .25; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .start-button { animation: none; }
+}
 
 @media (max-width: 900px) {
     .pixel-page .nav,
