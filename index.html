@@ -5,16 +5,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Kent Brian G. Garban's personal website.">
     <title>Kent Brian G. Garban | Personal Website</title>
+    <!-- TODO: Replace your-domain.example with the site's final deployed domain in all canonical and sharing URLs. -->
+    <link rel="canonical" href="https://your-domain.example/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Kent Brian G. Garban | Personal Website">
+    <meta property="og:description" content="Kent Brian G. Garban's personal website.">
+    <meta property="og:url" content="https://your-domain.example/">
+    <meta property="og:image" content="https://your-domain.example/images/Garbadawg.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Kent Brian G. Garban | Personal Website">
+    <meta name="twitter:description" content="Kent Brian G. Garban's personal website.">
+    <meta name="twitter:image" content="https://your-domain.example/images/Garbadawg.jpg">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
-<body class="landing-page">
+<body class="landing-page pixel-page">
+    <div class="loading-screen" aria-hidden="true"><span>LOADING</span><i></i><i></i><i></i></div>
+    <button class="sound-toggle" type="button" aria-label="Enable 8-bit sound effects" aria-pressed="false">SFX OFF</button>
+    <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="Go to home">Kent Brian G. Garban</a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
+        <div class="nav-links" id="primary-navigation">
+            <a class="active" href="index.html" aria-current="page">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
     <main class="title-screen">
         <h1>KENT BRIAN G. GARBAN</h1>
-        <p>IT Student · Web Developer</p>
-        <a class="start-button" href="home.html">▶ PRESS START</a>
+        <p class="title-subtitle">BSIT Student • Web Developer</p>
+        <a class="start-button" href="about.html">▶ PRESS START</a>
     </main>
     <script src="script.js"></script>
 </body>

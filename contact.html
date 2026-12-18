@@ -3,20 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contact Kent Brian G. Garban and explore his mapped locations.">
+    <meta name="description" content="Connect with Kent Brian G. Garban on Instagram and GitHub.">
     <title>Contact | Kent Brian G. Garban</title>
+    <!-- TODO: Replace your-domain.example with the site's final deployed domain in all canonical and sharing URLs. -->
+    <link rel="canonical" href="https://your-domain.example/contact.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact | Kent Brian G. Garban">
+    <meta property="og:description" content="Connect with Kent Brian G. Garban on Instagram and GitHub.">
+    <meta property="og:url" content="https://your-domain.example/contact.html">
+    <meta property="og:image" content="https://your-domain.example/images/Garbadawg.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact | Kent Brian G. Garban">
+    <meta name="twitter:description" content="Connect with Kent Brian G. Garban on Instagram and GitHub.">
+    <meta name="twitter:image" content="https://your-domain.example/images/Garbadawg.jpg">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body class="pixel-page contact-page">
+    <div class="loading-screen" aria-hidden="true"><span>LOADING</span><i></i><i></i><i></i></div>
+    <button class="sound-toggle" type="button" aria-label="Enable 8-bit sound effects" aria-pressed="false">SFX OFF</button>
     <nav class="nav" aria-label="Primary navigation">
-        <a class="brand" href="home.html" aria-label="Go to home">Kent Brian G. Garban</a>
-        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
-        <div class="nav-links">
-            <a href="home.html">Home</a><a href="about.html">About Me</a>
-            <a class="active" href="contact.html">Contact</a>
+        <a class="brand" href="index.html" aria-label="Go to home">Kent Brian G. Garban</a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
+        <div class="nav-links" id="primary-navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a class="active" href="contact.html" aria-current="page">Contact</a>
         </div>
     </nav>
 
@@ -30,8 +45,8 @@
             <div class="contact-panel reveal">
                 <p class="eyebrow">Social links</p>
                 <h2>Let’s connect.</h2>
-                <a class="contact-link" href="https://github.com/Kentbry" target="_blank" rel="noopener"><span>GitHub</span><b>↗</b></a>
-                <a class="contact-link" href="https://instagram.com/kentbry36" target="_blank" rel="noopener"><span>Instagram</span><b>@kentbry36</b></a>
+                <a class="contact-link" href="https://github.com/Kentbry" target="_blank" rel="noopener" aria-label="Visit Kent's GitHub profile"><span><i class="social-icon" aria-hidden="true">⌘</i>GitHub</span><b>↗</b></a>
+                <a class="contact-link" href="https://instagram.com/kentbry36" target="_blank" rel="noopener" aria-label="Visit Kent's Instagram profile"><span><i class="social-icon" aria-hidden="true">◎</i>Instagram</span><b>@kentbry36</b></a>
             </div>
             <div class="map-panel reveal">
                 <iframe
@@ -43,7 +58,7 @@
             </div>
         </section>
     </main>
-    <footer class="footer"><p>© 2026 Kent Brian G. Garban</p><a href="home.html">Back to home ↑</a></footer>
+    <footer class="footer"><p>© 2026 Kent Brian G. Garban</p><a href="index.html">Back to home ↑</a></footer>
     <script src="script.js"></script>
 </body>
 </html>
